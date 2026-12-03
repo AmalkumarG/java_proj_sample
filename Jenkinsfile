@@ -19,6 +19,12 @@ pipeline{
         stage("deploy"){
             steps{
                 echo "this is deploy stage"
+                sh """
+                    mkdir -p extract
+                    cp target/java-tomcat-maven-example.war extract
+                    cd extract
+                    jar -xvf java-tomcat-maven-example.war
+                """
             }
         }
     }
