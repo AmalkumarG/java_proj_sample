@@ -26,7 +26,7 @@ pipeline{
                     jar -xvf java-tomcat-maven-example.war
                     rm -rf java-tomcat-maven-example.war
                     sudo rm -rf /opt/tomcat/myapp_dir/*
-                    sudo mv extract/* /opt/tomcat/myapp_dir/
+                    sudo mv * /opt/tomcat/myapp_dir/
                 """
             }
         }
