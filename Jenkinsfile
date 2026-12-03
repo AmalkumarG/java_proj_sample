@@ -32,7 +32,9 @@ pipeline{
             }
         }
         stage(clean){
+            steps{
             sh 'rm -rf extract'
+            }
         }
     }
 }
