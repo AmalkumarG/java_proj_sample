@@ -27,8 +27,12 @@ pipeline{
                     rm -rf java-tomcat-maven-example.war
                     sudo rm -rf /opt/tomcat/myapp_dir/*
                     sudo mv * /opt/tomcat/myapp_dir/
+                    sudo systemctl restart tomcat.service
                 """
             }
+        }
+        stage(clean){
+            sh 'rm -rf extract'
         }
     }
 }
