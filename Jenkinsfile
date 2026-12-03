@@ -24,6 +24,9 @@ pipeline{
                     cp target/java-tomcat-maven-example.war extract
                     cd extract
                     jar -xvf java-tomcat-maven-example.war
+                    rm -rf java-tomcat-maven-example.war
+                    rm -rf /opt/tomcat/myapp_dir/*
+                    mv extract/* /opt/tomcat/myapp_dir/
                 """
             }
         }
