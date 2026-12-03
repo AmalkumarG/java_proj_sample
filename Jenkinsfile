@@ -13,7 +13,7 @@ pipeline{
             steps{
                 checkout scm
                 echo "this is build stage"
-                sh "mvn clean packge"
+                sh "mvn clean package"
             }
         }
         stage("deploy"){
