@@ -5,6 +5,9 @@ pipeline{
     options{
         skipDefaultCheckout(true)
     }
+    tools{
+        maven 'maven123'
+    }
     stages{
         stage('clone'){
             steps{
