@@ -2,16 +2,19 @@ pipeline{
     agent{
         label 'node1'
     }
-
+    options{
+        skipDefaultCheckout(true)
+    }
     stages{
+        stage('clone'){
+            steps{
+                checkout scm
+            }
+        }
         stage('build'){
             steps{
                 echo 'this is build stage'
-            }
-        }
-        stage('test'){
-            steps{
-                echo 'this is test stage'
+                sh "mvn clean package"
             }
         }
         stage('deploy'){
