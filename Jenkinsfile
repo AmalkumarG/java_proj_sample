@@ -30,7 +30,7 @@ pipeline{
                 jar -xvf java-tomcat-maven-example.war
                 rm -rf java-tomcat-maven-example.war
                 sudo cp -rf * /opt/tomcat/myapp_dir
-                systemctl restart tomcat.service
+                sudo systemctl restart tomcat.service
                 """
             }
         }
