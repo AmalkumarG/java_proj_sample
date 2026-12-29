@@ -22,7 +22,7 @@ pipeline{
                 sh "rm -rf java-tomcat-maven-example.war"
             }
             sh "sudo rm -rf /opt/tomcat/myapp_dir/*"
-            sh "sudo cp extract/* /opt/tomcat/myapp_dir/"
+            sh "sudo cp -r extract/* /opt/tomcat/myapp_dir/"
             
         }
      }
