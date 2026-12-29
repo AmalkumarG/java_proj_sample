@@ -23,6 +23,7 @@ pipeline{
             }
             sh "sudo rm -rf /opt/tomcat/myapp_dir/*"
             sh "sudo cp -r extract/* /opt/tomcat/myapp_dir/"
+            sh "sudo systemctl restart tomcat.service"
             
         }
      }
