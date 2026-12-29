@@ -12,9 +12,11 @@ pipeline{
             sh "mvn clean package"
         }
      }   
-     stage('test'){
+     stage('deploy'){
         steps{
             echo "this is test stage"
+            sh "mkdir -p extract"
+            sh "cp target/java-tomcat-maven-example.war extract"
         }
      }
     }
