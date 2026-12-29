@@ -18,7 +18,7 @@ pipeline{
             sh "mkdir -p extract"
             sh "cp target/java-tomcat-maven-example.war extract"
             sh "cd extract"
-            sh "jar -xvf java-tomcat-maven-example.war"
+            sh "jar -xvf extract/java-tomcat-maven-example.war"
         }
      }
     }
