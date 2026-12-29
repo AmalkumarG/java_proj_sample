@@ -2,10 +2,14 @@ pipeline{
     agent{
         label 'node1'
     }
+    tools{
+        maven "maven123"
+    }
     stages{
      stage('build'){
         steps{
             echo "this is build stage"
+            sh "mvn clean package"
         }
      }   
      stage('test'){
